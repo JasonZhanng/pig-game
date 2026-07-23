@@ -1,0 +1,22 @@
+﻿# Backup files
+*.bak
+
+# Build artifacts
+*.jar
+BOOT-INF/
+META-INF/
+org/
+
+# Dependencies / runtime
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+
+# Playwright
+.playwright-cli/
+
+# OS
+Thumbs.db
+.DS_Store
